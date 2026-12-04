@@ -623,3 +623,19 @@ footer{ background: var(--emerald) !important; color: var(--ivory); border-top:1
 ::selection{ background: rgba(180,154,94,.35); color: var(--ink); }
 header.page-hero{ padding-top:136px !important; padding-bottom:56px !important; }
 @media (max-width: 720px){ header.page-hero{ padding-top:112px !important; padding-bottom:40px !important; } }
+/* ===== Photography ===== */
+.has-img{ position:relative; background-size:cover !important; background-position:center !important; background-repeat:no-repeat !important; }
+header.hero.img-hero-terrace{ background-image:linear-gradient(90deg,rgba(15,42,38,.94) 0%,rgba(15,42,38,.78) 45%,rgba(15,42,38,.25) 100%),url(/images/hero-terrace.webp) !important; }
+#available.img-available-penthouse{ background-image:linear-gradient(180deg,rgba(15,42,38,.86),rgba(15,42,38,.92)),url(/images/available-penthouse.webp) !important; }
+.img-leasing-key{ background-image:linear-gradient(90deg,rgba(15,42,38,.95) 0%,rgba(15,42,38,.82) 50%,rgba(15,42,38,.35) 100%),url(/images/leasing-key.webp) !important; }
+.img-india-villa{ background-image:linear-gradient(90deg,rgba(15,42,38,.95) 0%,rgba(15,42,38,.85) 50%,rgba(15,42,38,.5) 100%),url(/images/india-villa.webp) !important; }
+.img-partners-stone{ background-image:linear-gradient(90deg,rgba(15,42,38,.96) 0%,rgba(15,42,38,.88) 55%,rgba(15,42,38,.45) 100%),url(/images/partners-stone.webp) !important; background-position:right center !important; }
+@media (max-width:720px){
+  header.hero.img-hero-terrace{ background-image:linear-gradient(180deg,rgba(15,42,38,.88),rgba(15,42,38,.94)),url(/images/hero-terrace-m.webp) !important; background-position:70% center !important; }
+  #available.img-available-penthouse{ background-image:linear-gradient(180deg,rgba(15,42,38,.9),rgba(15,42,38,.94)),url(/images/available-penthouse-m.webp) !important; }
+  .img-leasing-key{ background-image:linear-gradient(180deg,rgba(15,42,38,.88),rgba(15,42,38,.94)),url(/images/leasing-key-m.webp) !important; }
+  .img-india-villa{ background-image:linear-gradient(180deg,rgba(15,42,38,.88),rgba(15,42,38,.94)),url(/images/india-villa-m.webp) !important; }
+  .img-partners-stone{ background-image:linear-gradient(180deg,rgba(15,42,38,.9),rgba(15,42,38,.95)),url(/images/partners-stone-m.webp) !important; }
+}
+header.hero.has-img{ background-size:cover !important; background-repeat:no-repeat !important; background-position:center !important; }
+@media (max-width:720px){ header.hero.has-img{ background-position:70% center !important; } }
