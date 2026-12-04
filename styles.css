@@ -1,17 +1,23 @@
 :root{
-  --ink: #121212;
-  --ink-soft: #3A3A38;
-  --cream: #FAF9F6;
-  --white: #FFFFFF;
-  --line: #ECECE6;
-  --line-strong: #D8D8D0;
-  --turquoise: #00CED1;
-  --turquoise-deep: #007A7C;
-  --turquoise-ink: #00585A;
-  --turquoise-faint: #00CED11A;
-  --text-dim: #6B6B65;
-  --text-dim-2: #8A8A82;
-  --display: 'Space Grotesk', sans-serif;
+  --ink: #1A1A1A;
+  --ink-soft: #3B3934;
+  --cream: #F4EFE6;
+  --white: #FAF7F1;
+  --line: #E3DACB;
+  --line-strong: #CFC3AE;
+  --turquoise: #B49A5E;
+  --turquoise-deep: #1F5C52;
+  --turquoise-ink: #0F2A26;
+  --turquoise-faint: #B49A5E33;
+  --text-dim: #5E5A52;
+  --text-dim-2: #6F6A60;
+  --emerald: #0F2A26;
+  --emerald-2: #143630;
+  --ivory: #F4EFE6;
+  --gold: #B49A5E;
+  --gold-hover: #C9AF72;
+  --on-dark-dim: #A9B7B2;
+  --display: 'Playfair Display', Georgia, serif;
   --sans: 'Inter', sans-serif;
   --mono: 'IBM Plex Mono', monospace;
 }
@@ -416,9 +422,9 @@ body{ font-size:17px; }
 
 /* Section depth */
 header.hero{ background:
-  radial-gradient(ellipse 60% 70% at 85% 20%, rgba(0,122,124,.10), transparent 70%),
-  linear-gradient(rgba(0,122,124,.045) 1px, transparent 1px) 0 0/48px 48px,
-  linear-gradient(90deg, rgba(0,122,124,.045) 1px, transparent 1px) 0 0/48px 48px,
+  radial-gradient(ellipse 60% 70% at 85% 20%, rgba(180,154,94,.12), transparent 70%),
+  linear-gradient(rgba(180,154,94,.06) 1px, transparent 1px) 0 0/48px 48px,
+  linear-gradient(90deg, rgba(180,154,94,.06) 1px, transparent 1px) 0 0/48px 48px,
   var(--cream); }
 .serve{ background: var(--cream); }
 .serve:nth-of-type(even){ background: var(--white); }
@@ -428,22 +434,22 @@ header.hero{ background:
   box-shadow: 0 1px 2px rgba(18,18,18,.03), 0 8px 24px rgba(18,18,18,.04);
   transition: box-shadow .25s ease, transform .25s ease, border-color .25s ease; }
 .serve:nth-of-type(even) .serve-item{ background: var(--cream); }
-.serve-item:hover{ border-color: rgba(0,122,124,.35); box-shadow: 0 12px 32px rgba(0,122,124,.10); transform: translateY(-2px); }
+.serve-item:hover{ border-color: rgba(31,92,82,.35); box-shadow: 0 12px 32px rgba(180,154,94,.12); transform: translateY(-2px); }
 .serve-text{ max-width:none; }
 
 /* Available properties: soft teal band */
-#available{ background: linear-gradient(180deg, #EEF6F5 0%, var(--cream) 100%); }
+#available{ background: linear-gradient(180deg, var(--emerald) 0%, var(--cream) 100%); }
 #available .serve-item{ background: var(--white); }
 
 /* How we work: dark band */
-#how-we-work{ background: #0E2B2C; color: #E9F1F0; }
+#how-we-work{ background: var(--emerald); color: #E9F1F0; }
 #how-we-work h2{ color: #FFFFFF; }
-#how-we-work .eyebrow{ color: #7FD3D4; border-color: rgba(127,211,212,.4); }
+#how-we-work .eyebrow{ color: var(--gold); border-color: rgba(180,154,94,.45); }
 #how-we-work .serve-item{ background: rgba(255,255,255,.04); border-color: rgba(255,255,255,.10); box-shadow:none; }
 #how-we-work .serve-label{ color:#FFFFFF; }
-#how-we-work .serve-label span{ color:#7FD3D4 !important; }
-#how-we-work .serve-text{ color: #B9CBCA; }
-#how-we-work p a{ color:#7FD3D4 !important; border-color: rgba(127,211,212,.4) !important; }
+#how-we-work .serve-label span{ color:var(--gold) !important; }
+#how-we-work .serve-text{ color: var(--on-dark-dim); }
+#how-we-work p a{ color:var(--gold) !important; border-color: rgba(180,154,94,.45) !important; }
 
 /* Business direction: cream band */
 .ledger{ background: var(--cream); }
@@ -480,7 +486,7 @@ section, header.page-hero, footer{ padding-top:76px; padding-bottom:76px; }
 .snapshot{ background: var(--white); padding-top:56px; padding-bottom:56px; }
 .snap-grid{ display:grid; grid-template-columns: repeat(4, 1fr); gap:14px; margin-top:18px; }
 .snap-tile{ display:block; text-decoration:none; color:inherit; background: var(--cream); border:1px solid var(--line); border-radius:10px; padding:22px; transition: border-color .25s ease, transform .25s ease; }
-.snap-tile:hover{ border-color: rgba(0,122,124,.4); transform: translateY(-2px); }
+.snap-tile:hover{ border-color: rgba(31,92,82,.4); transform: translateY(-2px); }
 .snap-num{ font-family: var(--display); font-weight:700; font-size: clamp(28px, 3vw, 36px); color: var(--turquoise-deep); }
 .snap-label{ font-size:15px; line-height:1.45; color: var(--ink); margin-top:6px; }
 .snap-src{ font-size:12px; color: var(--text-dim); margin-top:10px; }
@@ -501,3 +507,119 @@ section, header.page-hero, footer{ padding-top:76px; padding-bottom:76px; }
 .qe-field:focus{ outline:none; border-color: var(--turquoise-deep); }
 @media (max-width: 900px){ .faq-wrap{ grid-template-columns: 1fr; } }
 @media (max-width: 720px){ .faq-item summary{ font-size:16.5px; } .faq-item{ padding:12px 0; } }
+
+
+/* =====================================================
+   EMERALD & IVORY THEME
+   Gold = one accent per view; never small gold text on ivory.
+   ===================================================== */
+body{ background: var(--ivory); color: var(--ink); }
+h1, h2, blockquote, .footer-tag{ font-family: var(--display); letter-spacing: -0.005em; }
+h1{ font-weight:600; }
+.serve h2, .ledger h2, .principles h2, .listings h2{ font-weight:600; color: var(--emerald); }
+blockquote{ font-style: italic; font-weight:500; color: var(--emerald); }
+.eyebrow{ color: var(--turquoise-deep); text-decoration-color: var(--gold); }
+
+/* Nav: emerald bar */
+nav, nav.scrolled{ background: var(--emerald) !important; border-bottom:1px solid rgba(180,154,94,.25) !important; box-shadow:none !important; }
+.nav-links a{ color: rgba(244,239,230,.78); }
+.nav-links a:hover, .nav-links a.active{ color: var(--ivory); border-color: var(--gold); }
+.nav-toggle{ color: var(--ivory); border-color: rgba(244,239,230,.4); background: transparent; }
+.nav-close{ color: var(--ivory); }
+@media (max-width: 900px){ .nav-links{ background: var(--emerald) !important; } .nav-links a{ color: var(--ivory); } }
+
+/* Logo: gold monogram on emerald */
+.wordmark .mark{ background: transparent; border:1px solid var(--gold); color: var(--gold); border-radius:2px; font-family: var(--display); font-weight:600; }
+.wordmark .mark .slice{ background: var(--gold); }
+.wordmark .word{ font-family: var(--sans); font-weight:500; font-size:14px; letter-spacing:.32em; color: var(--ivory); }
+.vault-link{ border-color: var(--gold) !important; }
+.vault-link .vmark{ color: var(--gold); }
+.vault-link .vslice{ background: var(--gold); }
+.vault-link:hover{ background: var(--gold); }
+.vault-link:hover .vmark{ color: var(--emerald); }
+
+/* Hero: emerald, ivory serif, single gold CTA */
+header.hero{ background:
+  radial-gradient(ellipse 55% 65% at 85% 15%, rgba(180,154,94,.14), transparent 70%),
+  linear-gradient(rgba(244,239,230,.035) 1px, transparent 1px) 0 0/56px 56px,
+  linear-gradient(90deg, rgba(244,239,230,.035) 1px, transparent 1px) 0 0/56px 56px,
+  var(--emerald) !important; color: var(--ivory); }
+header.hero h1{ color: var(--ivory); font-weight:600; }
+header.hero h1 em{ color: var(--ivory); opacity:.82; font-style: italic; font-weight:500; }
+header.hero .eyebrow{ color: rgba(244,239,230,.8); text-decoration-color: var(--gold); }
+header.hero .tagline-lead{ color: rgba(244,239,230,.85); font-family: var(--display); font-style: italic; }
+header.hero .tagline, header.hero .hero-alt, header.hero .coords{ color: var(--on-dark-dim) !important; }
+header.hero .hero-alt a{ color: var(--ivory); }
+header.hero .skyline path{ stroke: var(--gold); opacity:.35; }
+.cta{ background: var(--emerald); color: var(--ivory); border-radius:2px; letter-spacing:.14em; }
+.cta:hover{ background: var(--emerald-2); }
+header.hero .cta, .snapshot .cta{ background: var(--gold); color: var(--emerald); }
+header.hero .cta:hover{ background: var(--gold-hover); }
+
+/* Page heroes on inner pages: emerald */
+header.page-hero{ background: var(--emerald); color: var(--ivory); }
+header.page-hero h1{ color: var(--ivory); }
+header.page-hero .lede{ color: var(--on-dark-dim) !important; }
+header.page-hero .eyebrow{ color: rgba(244,239,230,.8); }
+header.page-hero .cta{ background: var(--gold); color: var(--emerald); }
+
+/* Snapshot: continues the emerald hero; gold numbers are this view's accent */
+.snapshot{ background: var(--emerald-2); color: var(--ivory); border-top:1px solid rgba(180,154,94,.2); }
+.snapshot .eyebrow{ color: rgba(244,239,230,.8); }
+.snap-tile{ background: transparent; border:none; border-left:1px solid rgba(180,154,94,.45); border-radius:0; padding:6px 22px; }
+.snap-tile:hover{ transform:none; border-left-color: var(--gold); }
+.snap-num{ color: var(--gold); font-weight:600; }
+.snap-label{ color: var(--ivory); }
+.snap-src{ color: var(--on-dark-dim); }
+.snapshot a{ color: var(--ivory) !important; border-color: rgba(244,239,230,.35) !important; }
+.snapshot p{ color: var(--on-dark-dim); }
+
+/* Ivory sections: hairlines instead of boxes */
+.thesis, .serve, .ledger{ background: var(--ivory); }
+.serve:nth-of-type(even){ background: var(--white); }
+.serve-grid{ gap:0 48px; border-top:1px solid var(--line); }
+.serve-item, .serve-item:nth-child(odd), .serve-item:nth-child(even), .serve:nth-of-type(even) .serve-item{
+  background: transparent !important; border:none; border-bottom:1px solid var(--line); border-radius:0; box-shadow:none !important; padding:26px 0; }
+.serve-item:hover{ transform:none; box-shadow:none; border-color: var(--line-strong); }
+.serve-label{ font-family: var(--display); font-weight:600; font-size:20px; color: var(--emerald); }
+
+/* Emerald feature bands */
+#available, #how-we-work{ background: var(--emerald) !important; color: var(--ivory); }
+#available h2, #how-we-work h2{ color: var(--ivory) !important; }
+#available .eyebrow, #how-we-work .eyebrow{ color: rgba(244,239,230,.8) !important; text-decoration-color: var(--gold); }
+#available .serve-grid, #how-we-work .serve-grid{ border-top-color: rgba(180,154,94,.3); }
+#available .serve-item, #how-we-work .serve-item{ border-bottom-color: rgba(180,154,94,.22) !important; background: transparent !important; }
+#available .serve-label, #how-we-work .serve-label{ color: var(--ivory) !important; }
+#how-we-work .serve-label span{ color: var(--gold) !important; }
+#available .serve-text, #how-we-work .serve-text{ color: var(--on-dark-dim) !important; }
+#available a, #how-we-work a{ color: var(--ivory) !important; border-color: rgba(244,239,230,.35) !important; }
+#available p{ color: var(--on-dark-dim); }
+#available > .reveal-up[style*="border-left"], #available div[style*="border-left"]{ border-color: rgba(180,154,94,.35) !important; border-left-color: var(--gold) !important; background: rgba(244,239,230,.03); }
+#available div[style*="border-left"] .serve-label{ color: var(--gold) !important; }
+
+/* Ledger */
+.ledger-name{ font-family: var(--display); font-weight:600; color: var(--emerald); }
+.ledger-row{ border-bottom-color: var(--line); }
+
+/* FAQ + forms */
+.faq-item summary{ font-family: var(--display); font-weight:600; color: var(--emerald); }
+.faq-item summary::after{ color: var(--turquoise-deep); }
+.qe-form{ background: var(--white) !important; border-radius:2px; box-shadow:none; border-color: var(--line-strong); }
+.qe-field{ border-radius:2px; background: #FFFDF9; }
+.qe-field:focus{ border-color: var(--emerald); }
+
+/* Footer: emerald */
+footer{ background: var(--emerald) !important; color: var(--ivory); border-top:1px solid rgba(180,154,94,.3); }
+.footer-tag{ color: var(--ivory); font-style: italic; font-weight:500; }
+.footer-contact a, .footer-nav a{ color: rgba(244,239,230,.8) !important; }
+.footer-contact a:hover, .footer-nav a:hover{ color: var(--gold) !important; }
+.footer-top, .footer-nav{ border-color: rgba(180,154,94,.25) !important; }
+.footer-bottom, .footer-disclaimer{ color: var(--on-dark-dim) !important; }
+
+/* Floating WhatsApp: quieter, on-brand */
+.wa-float{ background: var(--emerald); border:1px solid var(--gold); box-shadow: 0 6px 20px rgba(15,42,38,.3); }
+.wa-float svg{ fill: var(--gold); }
+
+::selection{ background: rgba(180,154,94,.35); color: var(--ink); }
+header.page-hero{ padding-top:136px !important; padding-bottom:56px !important; }
+@media (max-width: 720px){ header.page-hero{ padding-top:112px !important; padding-bottom:40px !important; } }

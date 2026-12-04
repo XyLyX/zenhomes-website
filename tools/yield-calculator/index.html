@@ -17,7 +17,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Rental Yield Calculator (AED & INR)", "url": "https://zenhomesglobal.com/tools/yield-calculator/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "AED"}, "publisher": {"@id": "https://zenhomesglobal.com/#organization"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="stylesheet" href="/styles.css">
 <script>document.documentElement.classList.add('js')</script>
@@ -56,11 +56,11 @@
       <div><label for="vacancy" style="display:block;font-size:13px;font-weight:500;margin:0 0 6px;color:var(--ink-soft);">Vacancy allowance (% of rent)</label><input id="vacancy" type="number" inputmode="decimal" min="0" step="0.5" value="5" style="width:100%;padding:12px 14px;border:1px solid var(--line-strong);border-radius:6px;font:inherit;font-size:16px;background:#fff;"></div>
       <div><label for="fx" style="display:block;font-size:13px;font-weight:500;margin:0 0 6px;color:var(--ink-soft);">AED to INR rate (edit to today&rsquo;s rate)</label><input id="fx" type="number" inputmode="decimal" min="0" step="0.01" value="25.9" style="width:100%;padding:12px 14px;border:1px solid var(--line-strong);border-radius:6px;font:inherit;font-size:16px;background:#fff;"></div>
     </div>
-    <div class="serve-item" style="background:#0E2B2C;color:#E9F1F0;border-color:#0E2B2C;">
+    <div class="serve-item" style="background:#0F2A26;color:#E9F1F0;border-color:#0F2A26;">
       <div class="serve-label" style="color:#fff;">Your estimate</div>
       <div id="out" style="display:grid;gap:16px;margin-top:10px;font-size:16px;"></div>
-      <p style="font-size:12.5px;color:#B9CBCA;margin-top:18px;line-height:1.6;">An estimate for illustration only, not financial advice. Actual rent, vacancy, service charges and costs vary by building and year. INR figures use the rate you enter.</p>
-      <a href="/contact.html?listing=Yield%20Calculator" class="cta" style="margin-top:18px;opacity:1;animation:none;background:#fff;color:#0E2B2C;">Get a proposal for a real property</a>
+      <p style="font-size:12.5px;color:#A9B7B2;margin-top:18px;line-height:1.6;">An estimate for illustration only, not financial advice. Actual rent, vacancy, service charges and costs vary by building and year. INR figures use the rate you enter.</p>
+      <a href="/contact.html?listing=Yield%20Calculator" class="cta" style="margin-top:18px;opacity:1;animation:none;background:#fff;color:#0F2A26;">Get a proposal for a real property</a>
     </div>
   </div>
 </section>
@@ -70,7 +70,7 @@
   function v(i){return parseFloat(document.getElementById(i).value)||0;}
   function f(n){return n.toLocaleString('en-US',{maximumFractionDigits:0});}
   function inr(n){return '₹'+(Math.abs(n)>=1e7?(n/1e7).toFixed(2)+' Cr':(n/1e5).toFixed(2)+' L');}
-  function row(l,a,i){return '<div><div style="font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:#7FD3D4;">'+l+'</div><div style="font-family:var(--display);font-size:24px;color:#fff;">'+a+'</div>'+(i?'<div style="font-size:14px;color:#B9CBCA;">'+i+'</div>':'')+'</div>';}
+  function row(l,a,i){return '<div><div style="font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:#B49A5E;">'+l+'</div><div style="font-family:var(--display);font-size:24px;color:#fff;">'+a+'</div>'+(i?'<div style="font-size:14px;color:#A9B7B2;">'+i+'</div>':'')+'</div>';}
   function calc(){
     var p=v('price'),c=v('costs'),r=v('rent'),s=v('service'),o=v('other'),vac=v('vacancy'),fx=v('fx');
     var eff=r*(1-vac/100), net=eff-s-o, total=p+c;
