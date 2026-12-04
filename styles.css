@@ -448,3 +448,30 @@ header.hero{ background:
 /* Business direction: cream band */
 .ledger{ background: var(--cream); }
 @media (max-width: 720px){ .serve-item, .serve-item:nth-child(odd), .serve-item:nth-child(even){ padding:22px; } .wordmark .word{ font-size:14px; letter-spacing:.12em; } }
+
+/* ===== Tighter vertical rhythm ===== */
+section, header.page-hero, footer{ padding-top:76px; padding-bottom:76px; }
+.serve h2, .ledger h2, .principles h2, .listings h2{ margin-bottom:36px; }
+.serve-grid{ gap:14px; }
+.ledger-row{ padding:20px 0; }
+@media (max-width: 720px){
+  section, header.page-hero, footer{ padding-top:44px; padding-bottom:44px; }
+  header.hero{ padding-top:96px; padding-bottom:40px; min-height:auto !important; }
+  .serve h2, .ledger h2, .principles h2, .listings h2{ margin-bottom:22px; }
+  .serve-grid{ gap:10px; }
+  .serve-item, .serve-item:nth-child(odd), .serve-item:nth-child(even){ padding:18px 18px; }
+  .serve-label{ font-size:17.5px; margin-bottom:6px; }
+  .serve-text{ font-size:15.5px; line-height:1.6; }
+  .ledger-row{ padding:14px 0; gap:6px; }
+  .lede{ margin-top:18px; }
+  .cta{ margin-top:24px; }
+  .footer-top{ padding-bottom:32px; gap:24px; }
+}
+@media (max-width: 720px){
+  .coords{ display:none; }
+  #about .lede{ font-size:16px !important; line-height:1.65; }
+  #available .serve-grid{ grid-template-columns: 1fr 1fr; }
+  #available .serve-label{ font-size:15.5px; }
+  #available .serve-text{ font-size:13.5px; }
+  #available .serve-item, #available .serve-item:nth-child(odd), #available .serve-item:nth-child(even){ padding:14px; }
+}
