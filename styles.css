@@ -6,7 +6,8 @@
   --line: #ECECE6;
   --line-strong: #D8D8D0;
   --turquoise: #00CED1;
-  --turquoise-deep: #00A5A8;
+  --turquoise-deep: #007A7C;
+  --turquoise-ink: #00585A;
   --turquoise-faint: #00CED11A;
   --text-dim: #6B6B65;
   --text-dim-2: #8A8A82;
@@ -168,14 +169,14 @@ h1 em{ font-style: normal; font-weight: 700; color: var(--turquoise-deep); }
   font-family: var(--sans); font-size: 12.5px; font-weight: 500; letter-spacing: 0.05em; text-transform: uppercase;
   text-decoration:none; border: none;
   color: var(--white); border-radius: 4px;
-  background: var(--turquoise);
+  background: var(--turquoise-deep);
   transition: background .25s ease, transform .15s ease;
   opacity:0; animation: reveal .9s ease 1.05s forwards;
   cursor:pointer;
 }
-.cta:hover{ background: var(--turquoise-deep); }
+.cta:hover{ background: var(--turquoise-ink); }
 .cta:active{ transform: scale(0.98); }
-.cta.solid{ background: var(--turquoise); color: var(--white); }
+.cta.solid{ background: var(--turquoise-deep); color: var(--white); }
 .cta.ghost{ background: none; color: var(--ink); border: 1px solid var(--line-strong); }
 .cta.ghost:hover{ border-color: var(--turquoise); color: var(--turquoise-deep); background: var(--turquoise-faint); }
 .coords{
@@ -226,8 +227,8 @@ blockquote{
 }
 .lede{ max-width: 640px; margin-top: 30px; font-size: 15.5px; line-height: 1.85; color: var(--text-dim); }
 
-.reveal-up{ opacity:0; transform: translateY(24px); transition: opacity .8s ease, transform .8s cubic-bezier(.2,.7,.2,1); }
-.reveal-up.in-view{ opacity:1; transform: translateY(0); }
+.js .reveal-up{ opacity:0; transform: translateY(24px); transition: opacity .8s ease, transform .8s cubic-bezier(.2,.7,.2,1); }
+.js .reveal-up.in-view{ opacity:1; transform: translateY(0); }
 
 /* ---------- SERVE grid ---------- */
 .serve{ background: var(--cream); }
@@ -250,14 +251,15 @@ blockquote{
 /* ---------- LEDGER ---------- */
 .ledger{ background: var(--white); color: var(--ink); }
 .ledger-list{ border-top: 1px solid var(--line); }
-.ledger-row{ display:flex; align-items: baseline; gap: 18px; padding: 26px 0; border-bottom: 1px solid var(--line); cursor: default; }
+.ledger-row{ display:grid; grid-template-columns: minmax(200px, 280px) 1fr; align-items: baseline; gap: 18px 40px; padding: 26px 0; border-bottom: 1px solid var(--line); cursor: default; }
 .ledger-name{ font-family: var(--display); font-size: 17px; font-weight: 500; white-space: nowrap; color: var(--ink); flex-shrink:0; transition: color .3s ease; }
 .ledger-leader{ flex:1; border-bottom: 1px dotted var(--line-strong); transform: scaleX(0) translateY(-6px); transform-origin: left; transition: transform .8s cubic-bezier(.2,.8,.2,1); }
 .ledger-row.in-view .ledger-leader{ transform: scaleX(1) translateY(-6px); }
-.ledger-text{ font-size: 13.5px; line-height: 1.6; color: var(--text-dim); max-width: 42ch; flex-shrink:0; text-align:right; }
+.ledger-text{ font-size: 15px; line-height: 1.65; color: var(--ink-soft); max-width: 62ch; text-align:left; }
+.ledger-leader{ display:none; }
 .ledger-row:hover .ledger-name{ color: var(--turquoise-deep); }
 @media (max-width: 800px){
-  .ledger-row{ flex-direction:column; align-items:flex-start; gap:10px; }
+  .ledger-row{ grid-template-columns: 1fr; gap:10px; }
   .ledger-leader{ display:none; }
   .ledger-text{ text-align:left; max-width: 100%; }
 }
@@ -331,7 +333,7 @@ blockquote{
 .field-row{ display:grid; grid-template-columns: 1fr 1fr; gap: 22px; }
 @media (max-width: 560px){ .field-row{ grid-template-columns: 1fr; } }
 .submit-btn{
-  width:100%; padding: 15px; margin-top: 8px; background: var(--turquoise); color: var(--white);
+  width:100%; padding: 15px; margin-top: 8px; background: var(--turquoise-deep); color: var(--white);
   border: none; font-family: var(--sans); font-size: 12px; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; cursor:pointer;
   border-radius: 4px;
   transition: background .25s ease;
@@ -381,3 +383,9 @@ footer{ background: var(--cream); color: var(--ink); border-top: 1px solid var(-
   .reveal-up, .ledger-row .ledger-leader, h1 .line span, .eyebrow, .tagline, .cta, .coords{ opacity:1 !important; transform:none !important; }
   .skyline path{ stroke-dashoffset:0 !important; }
 }
+
+/* Floating WhatsApp */
+.wa-float{ position:fixed; right:20px; bottom:20px; z-index:900; width:56px; height:56px; border-radius:50%; background:#25D366; display:flex; align-items:center; justify-content:center; box-shadow:0 6px 20px rgba(0,0,0,.18); transition: transform .2s ease; }
+.wa-float:hover{ transform: scale(1.06); }
+.wa-float svg{ width:30px; height:30px; fill:#fff; }
+@media print{ .wa-float{ display:none; } }
