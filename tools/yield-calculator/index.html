@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rental Yield Calculator (AED &amp; INR) | Zen Homes</title>
+<meta name="description" content="Free rental yield calculator for UAE property, with figures in AED and INR for NRI investors: gross yield, net yield and annual net income.">
+<link rel="canonical" href="https://zenhomesglobal.com/tools/yield-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rental Yield Calculator (AED &amp; INR) | Zen Homes">
+<meta property="og:description" content="Free rental yield calculator for UAE property, with figures in AED and INR for NRI investors: gross yield, net yield and annual net income.">
+<meta property="og:url" content="https://zenhomesglobal.com/tools/yield-calculator/">
+<meta property="og:image" content="https://zenhomesglobal.com/og-image.jpg">
+<meta property="og:site_name" content="Zen Homes">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://zenhomesglobal.com/"}, {"@type": "ListItem", "position": 2, "name": "Rental Yield Calculator", "item": "https://zenhomesglobal.com/tools/yield-calculator/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Rental Yield Calculator (AED & INR)", "url": "https://zenhomesglobal.com/tools/yield-calculator/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "AED"}, "publisher": {"@id": "https://zenhomesglobal.com/#organization"}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="/styles.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<nav id="siteNav">
+  <a href="/" class="wordmark" aria-label="Zen Homes home"><span class="mark" aria-hidden="true">Z<span class="slice"></span>H</span><span class="word">ZEN HOMES</span></a>
+  <button class="nav-toggle" id="navToggle" aria-label="Open menu">Menu</button>
+  <ul class="nav-links">
+    <button class="nav-close" aria-label="Close menu">Close</button>
+    <li><a href="/about/">About</a></li>
+    <li><a href="/who-we-serve/">Who We Serve</a></li>
+    <li><a href="/portfolio.html">Portfolio Intelligence</a></li>
+    <li><a href="/leasing.html">Leasing</a></li>
+    <li><a href="/insights/">Insights</a></li>
+    <li><a href="/contact.html">Contact</a></li>
+    <li><a href="/vault/" class="vault-link" title="Private Vault — client login" aria-label="Private Vault (client login)"><span class="vmark">Z<span class="vslice"></span>H</span></a></li>
+  </ul>
+</nav>
+
+<header class="page-hero">
+  <span class="eyebrow">Investor Tools</span>
+  <h1>Rental Yield Calculator.</h1>
+  <p class="lede">Estimate gross and net rental yield on a UAE property, with income and total investment in AED and INR. Change any number and the results update.</p>
+</header>
+
+<section class="serve">
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;align-items:start;">
+    <div class="serve-item" style="display:grid;gap:14px;">
+      <div><label for="price" style="display:block;font-size:13px;font-weight:500;margin:0 0 6px;color:var(--ink-soft);">Purchase price (AED)</label><input id="price" type="number" inputmode="decimal" min="0" step="any" value="2000000" style="width:100%;padding:12px 14px;border:1px solid var(--line-strong);border-radius:6px;font:inherit;font-size:16px;background:#fff;"></div>
+      <div><label for="costs" style="display:block;font-size:13px;font-weight:500;margin:0 0 6px;color:var(--ink-soft);">Purchase costs (AED): DLD fee, agency, registration</label><input id="costs" type="number" inputmode="decimal" min="0" step="any" value="90000" style="width:100%;padding:12px 14px;border:1px solid var(--line-strong);border-radius:6px;font:inherit;font-size:16px;background:#fff;"></div>
+      <div><label for="rent" style="display:block;font-size:13px;font-weight:500;margin:0 0 6px;color:var(--ink-soft);">Annual rent (AED)</label><input id="rent" type="number" inputmode="decimal" min="0" step="any" value="130000" style="width:100%;padding:12px 14px;border:1px solid var(--line-strong);border-radius:6px;font:inherit;font-size:16px;background:#fff;"></div>
+      <div><label for="service" style="display:block;font-size:13px;font-weight:500;margin:0 0 6px;color:var(--ink-soft);">Annual service charges (AED)</label><input id="service" type="number" inputmode="decimal" min="0" step="any" value="25000" style="width:100%;padding:12px 14px;border:1px solid var(--line-strong);border-radius:6px;font:inherit;font-size:16px;background:#fff;"></div>
+      <div><label for="other" style="display:block;font-size:13px;font-weight:500;margin:0 0 6px;color:var(--ink-soft);">Other annual costs (AED): maintenance, management, insurance</label><input id="other" type="number" inputmode="decimal" min="0" step="any" value="8000" style="width:100%;padding:12px 14px;border:1px solid var(--line-strong);border-radius:6px;font:inherit;font-size:16px;background:#fff;"></div>
+      <div><label for="vacancy" style="display:block;font-size:13px;font-weight:500;margin:0 0 6px;color:var(--ink-soft);">Vacancy allowance (% of rent)</label><input id="vacancy" type="number" inputmode="decimal" min="0" step="0.5" value="5" style="width:100%;padding:12px 14px;border:1px solid var(--line-strong);border-radius:6px;font:inherit;font-size:16px;background:#fff;"></div>
+      <div><label for="fx" style="display:block;font-size:13px;font-weight:500;margin:0 0 6px;color:var(--ink-soft);">AED to INR rate (edit to today&rsquo;s rate)</label><input id="fx" type="number" inputmode="decimal" min="0" step="0.01" value="25.9" style="width:100%;padding:12px 14px;border:1px solid var(--line-strong);border-radius:6px;font:inherit;font-size:16px;background:#fff;"></div>
+    </div>
+    <div class="serve-item" style="background:#0E2B2C;color:#E9F1F0;border-color:#0E2B2C;">
+      <div class="serve-label" style="color:#fff;">Your estimate</div>
+      <div id="out" style="display:grid;gap:16px;margin-top:10px;font-size:16px;"></div>
+      <p style="font-size:12.5px;color:#B9CBCA;margin-top:18px;line-height:1.6;">An estimate for illustration only, not financial advice. Actual rent, vacancy, service charges and costs vary by building and year. INR figures use the rate you enter.</p>
+      <a href="/contact.html?listing=Yield%20Calculator" class="cta" style="margin-top:18px;opacity:1;animation:none;background:#fff;color:#0E2B2C;">Get a proposal for a real property</a>
+    </div>
+  </div>
+</section>
+<script>
+(function(){
+  var ids=['price','costs','rent','service','other','vacancy','fx'];
+  function v(i){return parseFloat(document.getElementById(i).value)||0;}
+  function f(n){return n.toLocaleString('en-US',{maximumFractionDigits:0});}
+  function inr(n){return '₹'+(Math.abs(n)>=1e7?(n/1e7).toFixed(2)+' Cr':(n/1e5).toFixed(2)+' L');}
+  function row(l,a,i){return '<div><div style="font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:#7FD3D4;">'+l+'</div><div style="font-family:var(--display);font-size:24px;color:#fff;">'+a+'</div>'+(i?'<div style="font-size:14px;color:#B9CBCA;">'+i+'</div>':'')+'</div>';}
+  function calc(){
+    var p=v('price'),c=v('costs'),r=v('rent'),s=v('service'),o=v('other'),vac=v('vacancy'),fx=v('fx');
+    var eff=r*(1-vac/100), net=eff-s-o, total=p+c;
+    var gross=p?r/p*100:0, ny=total?net/total*100:0;
+    document.getElementById('out').innerHTML=
+      row('Gross yield',gross.toFixed(2)+'%')+
+      row('Net yield (on total cost)',ny.toFixed(2)+'%')+
+      row('Annual net income','AED '+f(net),fx?inr(net*fx):'')+
+      row('Total investment','AED '+f(total),fx?inr(total*fx):'');
+  }
+  ids.forEach(function(i){document.getElementById(i).addEventListener('input',calc);});
+  calc();
+})();
+</script>
+
+<section class="serve" style="padding-top:0;">
+  <p>For context on typical yields, see <a href="/india/" style="color:var(--turquoise-deep); text-decoration:none; border-bottom:1px solid var(--turquoise-faint);">Dubai vs India rental yields in our NRI guide</a> and our latest <a href="/insights/" style="color:var(--turquoise-deep); text-decoration:none; border-bottom:1px solid var(--turquoise-faint);">market Insights</a>.</p>
+</section>
+
+<footer id="contact">
+  <div class="footer-top">
+    <div class="footer-tag">Where Wealth Finds Its Address.</div>
+    <div class="footer-contact">
+      <a href="mailto:hello@zenhomesglobal.com">hello@zenhomesglobal.com</a>
+      <a href="https://wa.me/971568564672" rel="noopener">WhatsApp +971 56 856 4672</a>
+      <a href="/contact.html">Dubai, United Arab Emirates</a>
+      <a href="/">Home</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Zen Homes. All rights reserved.</span>
+    <span>Private Property Advisory</span>
+  </div>
+</footer>
+
+<script src="/script.js"></script>
+</body>
+</html>
