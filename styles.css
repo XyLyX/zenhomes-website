@@ -475,3 +475,29 @@ section, header.page-hero, footer{ padding-top:76px; padding-bottom:76px; }
   #available .serve-text{ font-size:13.5px; }
   #available .serve-item, #available .serve-item:nth-child(odd), #available .serve-item:nth-child(even){ padding:14px; }
 }
+
+/* ===== Market snapshot ===== */
+.snapshot{ background: var(--white); padding-top:56px; padding-bottom:56px; }
+.snap-grid{ display:grid; grid-template-columns: repeat(4, 1fr); gap:14px; margin-top:18px; }
+.snap-tile{ display:block; text-decoration:none; color:inherit; background: var(--cream); border:1px solid var(--line); border-radius:10px; padding:22px; transition: border-color .25s ease, transform .25s ease; }
+.snap-tile:hover{ border-color: rgba(0,122,124,.4); transform: translateY(-2px); }
+.snap-num{ font-family: var(--display); font-weight:700; font-size: clamp(28px, 3vw, 36px); color: var(--turquoise-deep); }
+.snap-label{ font-size:15px; line-height:1.45; color: var(--ink); margin-top:6px; }
+.snap-src{ font-size:12px; color: var(--text-dim); margin-top:10px; }
+@media (max-width: 900px){ .snap-grid{ grid-template-columns: 1fr 1fr; } }
+@media (max-width: 720px){ .snapshot{ padding-top:36px; padding-bottom:36px; } .snap-tile{ padding:14px; } .snap-label{ font-size:13.5px; } }
+
+/* ===== FAQ + quick enquiry ===== */
+.faq-wrap{ display:grid; grid-template-columns: 1.4fr 1fr; gap:28px; align-items:start; }
+.faq-item{ border-bottom:1px solid var(--line); padding:16px 0; }
+.faq-item summary{ cursor:pointer; font-family: var(--display); font-size:18px; font-weight:500; list-style:none; display:flex; justify-content:space-between; gap:16px; }
+.faq-item summary::-webkit-details-marker{ display:none; }
+.faq-item summary::after{ content:'+'; color: var(--turquoise-deep); font-size:22px; line-height:1; }
+.faq-item[open] summary::after{ content:'–'; }
+.faq-item p{ margin-top:10px; font-size:16px; line-height:1.65; color: var(--ink-soft); }
+.qe-form{ background: var(--white); border:1px solid var(--line); border-radius:10px; padding:24px; display:grid; gap:10px; box-shadow: 0 8px 24px rgba(18,18,18,.05); }
+.serve:nth-of-type(even) .qe-form{ background: var(--cream); }
+.qe-field{ width:100%; padding:12px 14px; border:1px solid var(--line-strong); border-radius:6px; font:inherit; font-size:15px; background:#fff; color: var(--ink); }
+.qe-field:focus{ outline:none; border-color: var(--turquoise-deep); }
+@media (max-width: 900px){ .faq-wrap{ grid-template-columns: 1fr; } }
+@media (max-width: 720px){ .faq-item summary{ font-size:16.5px; } .faq-item{ padding:12px 0; } }
