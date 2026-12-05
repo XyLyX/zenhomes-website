@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-<rect width="64" height="64" rx="12" fill="#FAF9F6"/>
-<text x="14" y="42" font-family="Arial, sans-serif" font-weight="700" font-size="26" fill="#121212">Z</text>
-<rect x="30" y="20" width="3" height="24" fill="#00CED1"/>
-<text x="36" y="42" font-family="Arial, sans-serif" font-weight="700" font-size="26" fill="#121212">H</text>
+<rect width="64" height="64" rx="10" fill="#0F2A26"/>
+<rect x="10" y="10" width="44" height="44" fill="none" stroke="#B49A5E" stroke-width="2"/>
+<text x="21" y="41" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="20" fill="#B49A5E">Z</text>
+<rect x="31" y="22" width="1.5" height="20" fill="#B49A5E"/>
+<text x="43" y="41" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="20" fill="#B49A5E">H</text>
 </svg>
