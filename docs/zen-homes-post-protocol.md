@@ -1,5 +1,5 @@
 # Zen Homes Post Protocol
-Version 1.0 | 16 December 2026 | Applies to all future Zen Homes Global posts
+Version 1.1 | 16 December 2026 | Applies to all future Zen Homes Global posts
 
 ## 1. Scope and classification
 Apply this checklist to every new portfolio or insights publication and material update. Classify as independent editorial research, prospective commercial opportunity, or authorised listing. Never imply a mandate or partnership without evidence. For prospective opportunities, showcase, capture and qualify demand, then approach the developer; do not initiate outreach automatically.
@@ -12,6 +12,9 @@ Use the existing Zen Homes design, navigation, typography, responsive article st
 
 ## 4. Visual assets
 Use authenticated developer/architect assets with appropriate reuse rights, attribution and captions; distinguish renders from completed photographs and approved drawings from marketing plans. Include available masterplans, layouts, elevations, interiors and amenity references in full-width readable figures with full-resolution links. If rights or authenticity are unresolved, link to the original source and use clearly labelled original editorial illustrations; never invent official plans. Independent design concepts must be separately credited and labelled as conceptual, not developer offerings.
+
+### 4.1 Comprehensive visual coverage — mandatory
+For every project portfolio and relevant project-based insight, build an asset register across the developer, architect, regulator, official brochures, reputable listing galleries and official project videos. Include every distinct, relevant, authenticated and appropriately licensed available asset in both the website and branded PDF, not merely a hero image or external links. Cover aerial views, masterplan, site/location maps, phase and plot layouts, each available unit type and floor level, elevations, exterior architecture, interiors, clubhouse, amenities, landscaping and dated construction photographs where available. Deduplicate and exclude unrelated, low-quality or misleading imagery. Record source URL, asset category, provenance, reuse status and whether it is a render, photograph, marketing plan or approved drawing. Use full-width expandable figures on the website and readable, appropriately sized images in the PDF; give detailed plans dedicated pages where needed. Expand presentation length to accommodate the actual asset inventory rather than imposing a fixed page count. Where rights, provenance or original files are unresolved, link to the source and explicitly record the missing asset and reason; do not invent or substitute generic imagery. Never label a conceptual drawing as an official plan. Complete visual QA on both website and PDF before declaring the post complete.
 
 ## 5. Downloadable client presentation — mandatory
 Every new substantive portfolio or insights post must have a relevant branded downloadable PDF, following the Arabian Hills Estate precedent. For short updates or non-project posts, use an appropriate existing related presentation or a concise topic-specific PDF; document any explicitly approved exception. Include relevant overview, verified facts, architectural references, layouts where available, analysis, risks, sources, date, CTA and disclaimers. Keep public PDF free of unsupported claims and confidential material. Review readability, links and page layout before upload.
@@ -28,6 +31,7 @@ Prepare LinkedIn/Instagram copy and relevant visuals after publication QA. Do no
 ## 9. Release checklist
 - [ ] Research and source register complete; gaps disclosed
 - [ ] Classification, claims and visual rights reviewed
+- [ ] Comprehensive asset register, website gallery and PDF visual coverage checked; missing assets and reasons documented
 - [ ] Dedicated page and correct index entry
 - [ ] SEO, canonical, cross-links and applicable feed/sitemap
 - [ ] Branded PDF reviewed and privately uploaded
